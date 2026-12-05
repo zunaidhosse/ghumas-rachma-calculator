@@ -117,7 +117,7 @@ export function PWAManager({
             <div className="h-12 w-12 shrink-0 overflow-hidden rounded-2xl border border-[var(--line)] bg-[#151225]">
               {!iconError ? (
                 <img
-                  src="/pwa-192x192.png"
+                  src="./pwa-192x192.png"
                   alt="ঘুমাস · রাচমা আইকন"
                   referrerPolicy="no-referrer"
                   onError={() => setIconError(true)}
