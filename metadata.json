@@ -1,0 +1,6 @@
+{
+  "name": "ঘুমাস · রাচমা — মাপের হিসাব",
+  "description": "মোট লম্বা, রাচমার সাইজ ও সংখ্যা অনুযায়ী সঠিক ঘুমাস বিভাজন ও ভিজ্যুয়াল মাপের চিত্র হিসাব করার টুল।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

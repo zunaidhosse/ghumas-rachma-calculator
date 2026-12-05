@@ -1,0 +1,94 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #f3f1f9;
+  --bg2: #e9e5f3;
+  --surface: rgba(255, 255, 255, 0.84);
+  --surface2: rgba(247, 245, 253, 0.94);
+  --text: #211b32;
+  --muted: #676078;
+  --muted2: #7e768f;
+  --line: rgba(83, 65, 122, 0.14);
+  --accent: #6c4bc4;
+  --accent2: #5838ab;
+  --accentGlow: rgba(116, 84, 200, 0.18);
+  --green: #12805e;
+  --gold: #9a6917;
+  --danger: #b92d4a;
+  --shadow: 0 18px 48px rgba(55, 42, 87, 0.08);
+  --input-bg: rgba(245, 242, 251, 0.92);
+}
+
+html.dark {
+  --bg: #0b0a13;
+  --bg2: #151225;
+  --surface: rgba(28, 25, 43, 0.78);
+  --surface2: rgba(39, 34, 58, 0.82);
+  --text: #f7f4ff;
+  --muted: #b0a9c4;
+  --muted2: #8c84a1;
+  --line: rgba(205, 190, 255, 0.14);
+  --accent: #a78bfa;
+  --accent2: #7657dc;
+  --accentGlow: rgba(151, 118, 244, 0.25);
+  --green: #5dd6aa;
+  --gold: #f2c46d;
+  --danger: #ff8c9c;
+  --shadow: 0 24px 64px rgba(0, 0, 0, 0.36);
+  --input-bg: rgba(9, 8, 17, 0.6);
+}
+
+@layer base {
+  html {
+    min-height: 100%;
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: "Hind Siliguri", system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    color: var(--text);
+    background:
+      radial-gradient(ellipse at 8% 0%, rgba(120, 86, 213, 0.2), transparent 36%),
+      radial-gradient(ellipse at 96% 18%, rgba(44, 171, 143, 0.11), transparent 32%),
+      linear-gradient(155deg, var(--bg), var(--bg2));
+    transition: background-color 0.25s ease, color 0.25s ease;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    opacity: 0.45;
+  }
+}
+
+.font-display-num {
+  font-family: "Manrope", "Hind Siliguri", system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.ghumas-segment {
+  background: linear-gradient(145deg, #249b78, #11614f);
+  border: 1px solid rgba(109, 235, 190, 0.45);
+  color: #f5fffb;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+
+.rachma-segment {
+  background: linear-gradient(145deg, #bd9145, #77501e);
+  border: 1px solid rgba(255, 218, 139, 0.5);
+  color: #fffaf0;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

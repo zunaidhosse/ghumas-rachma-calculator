@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#19142c" />
+      <stop offset="55%" stop-color="#2c2157" />
+      <stop offset="100%" stop-color="#5d3fb0" />
+    </linearGradient>
+    <linearGradient id="greenBar" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#36be91" />
+      <stop offset="100%" stop-color="#147459" />
+    </linearGradient>
+    <linearGradient id="goldBar" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e7b65b" />
+      <stop offset="100%" stop-color="#8b5e21" />
+    </linearGradient>
+    <linearGradient id="violetGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b49aff" />
+      <stop offset="100%" stop-color="#7657dc" />
+    </linearGradient>
+  </defs>
+
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bgGrad)" stroke="rgba(205,190,255,0.28)" stroke-width="6" />
+
+  <!-- Top measure ruler line -->
+  <g stroke="#c9b8ff" stroke-width="10" stroke-linecap="round" opacity="0.9">
+    <line x1="92" y1="138" x2="420" y2="138" />
+    <line x1="92" y1="118" x2="92" y2="158" />
+    <line x1="201" y1="126" x2="201" y2="150" />
+    <line x1="311" y1="126" x2="311" y2="150" />
+    <line x1="420" y1="118" x2="420" y2="158" />
+  </g>
+
+  <!-- Proportional Ghumas / Rachma visual segments -->
+  <rect x="86" y="196" width="90" height="128" rx="22" fill="url(#greenBar)" stroke="rgba(160,255,225,0.55)" stroke-width="4" />
+  <rect x="188" y="196" width="60" height="128" rx="20" fill="url(#goldBar)" stroke="rgba(255,228,165,0.6)" stroke-width="4" />
+  <rect x="260" y="196" width="90" height="128" rx="22" fill="url(#greenBar)" stroke="rgba(160,255,225,0.55)" stroke-width="4" />
+  <rect x="362" y="196" width="64" height="128" rx="20" fill="url(#goldBar)" stroke="rgba(255,228,165,0.6)" stroke-width="4" />
+
+  <!-- Bottom accent bar -->
+  <rect x="128" y="368" width="256" height="22" rx="11" fill="url(#violetGlow)" opacity="0.95" />
+</svg>

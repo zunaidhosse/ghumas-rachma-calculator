@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGradMask" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141024" />
+      <stop offset="55%" stop-color="#291f52" />
+      <stop offset="100%" stop-color="#5d3fb0" />
+    </linearGradient>
+    <linearGradient id="greenBarMask" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#36be91" />
+      <stop offset="100%" stop-color="#147459" />
+    </linearGradient>
+    <linearGradient id="goldBarMask" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e7b65b" />
+      <stop offset="100%" stop-color="#8b5e21" />
+    </linearGradient>
+    <linearGradient id="violetGlowMask" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b49aff" />
+      <stop offset="100%" stop-color="#7657dc" />
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed solid/gradient background for maskable safe-zone compliance -->
+  <rect x="0" y="0" width="512" height="512" fill="url(#bgGradMask)" />
+
+  <!-- Centered artwork within inner 70% safe zone (76..436) -->
+  <g stroke="#c9b8ff" stroke-width="9" stroke-linecap="round" opacity="0.92">
+    <line x1="126" y1="168" x2="386" y2="168" />
+    <line x1="126" y1="152" x2="126" y2="184" />
+    <line x1="212" y1="158" x2="212" y2="178" />
+    <line x1="300" y1="158" x2="300" y2="178" />
+    <line x1="386" y1="152" x2="386" y2="184" />
+  </g>
+
+  <rect x="122" y="212" width="72" height="104" rx="18" fill="url(#greenBarMask)" stroke="rgba(160,255,225,0.55)" stroke-width="3.5" />
+  <rect x="204" y="212" width="48" height="104" rx="16" fill="url(#goldBarMask)" stroke="rgba(255,228,165,0.6)" stroke-width="3.5" />
+  <rect x="262" y="212" width="72" height="104" rx="18" fill="url(#greenBarMask)" stroke="rgba(160,255,225,0.55)" stroke-width="3.5" />
+  <rect x="344" y="212" width="46" height="104" rx="16" fill="url(#goldBarMask)" stroke="rgba(255,228,165,0.6)" stroke-width="3.5" />
+
+  <rect x="156" y="346" width="200" height="18" rx="9" fill="url(#violetGlowMask)" opacity="0.95" />
+</svg>
