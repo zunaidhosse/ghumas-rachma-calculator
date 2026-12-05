@@ -60,7 +60,7 @@ const DEFAULT_BUTTON_SIZE = '16';
 const DEFAULT_RACHMA_COUNT = '2';
 const HISTORY_STORAGE_KEY = 'ghumas_rachma_history_v1';
 const HELPLINE_URL = 'https://zunaidhosse.github.io/My-contact/';
-const SHARE_APP_URL = 'https://zunaidhosse.github.io/shop_hisab_offline/';
+const SHARE_APP_URL = 'https://zunaidhosse.github.io/ghumas-rachma-calculator/';
 
 const fmt = (n: number): string => Number(n.toFixed(4)).toString();
 
